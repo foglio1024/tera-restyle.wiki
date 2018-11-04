@@ -60,3 +60,11 @@ There isn't a standalone package for this window, but everything is in **[S1UIRE
 
 Most of popups are already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)**, while some others are inside
 **[S1UI_InteractionPopup](https://github.com/Foglio1024/tera-restyle/raw/master/InteractionPopup/S1UI_InteractionPopup.gpk)**.
+
+---
+
+### Trade broker (wip)
+
+![](https://cdn.discordapp.com/attachments/508588652243451937/508760533734916106/unknown.png)
+
+Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)**, as only the background was changed for now.
