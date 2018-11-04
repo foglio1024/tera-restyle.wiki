@@ -5,6 +5,12 @@ This repository will contain modded TERA `gpk` files related to main ingame wind
 - Go to `TERA/Client/S1Game/CookedPC` and create a `_restyle` folder (or any name, as long as has `_` as prefix). If you're already using other mods or TCC gpks for UI removal, you can use that same folder (usually `_S1UI`).
 - Download the gpks you want and drop them in there.
 
+**Note:** if windows look blurry and you're using modded `S1Engine.ini` you should change it to this (thanks Xtortion):
+```ini
+LIGHT_TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0,MinMagFilter=aniso,MipFilter=point)
+TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0)
+```
+
 ### Inventory
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508589384677851137/unknown.png)
 
