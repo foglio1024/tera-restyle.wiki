@@ -10,20 +10,29 @@ This repository will contain modded TERA `gpk` files related to main ingame wind
 LIGHT_TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0,MinMagFilter=aniso,MipFilter=point)
 TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0)
 ```
+---
 
 ### Inventory
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508589384677851137/unknown.png)
 
-[Download](https://github.com/Foglio1024/tera-restyle/raw/master/InventoryWindow/S1UI_InventoryWindow.gpk)
+**[Download](https://github.com/Foglio1024/tera-restyle/raw/master/InventoryWindow/S1UI_InventoryWindow.gpk)**
 
+---
 ### Bank
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508597700627922954/unknown.png)
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508598672250896385/unknown.png)
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508597995277778954/unknown.png)
 
-[Download](https://github.com/Foglio1024/tera-restyle/raw/master/WareHouseWindow/S1UI_WareHouseWindow.gpk)
+**[Download](https://github.com/Foglio1024/tera-restyle/raw/master/WareHouseWindow/S1UI_WareHouseWindow.gpk)**
 
+---
 ### Crafting popup
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508590139019231232/unknown.png)
 
-[Download](https://github.com/Foglio1024/tera-restyle/raw/master/ProductionCreatePopUp/S1UI_ProductionCreatePopUp.gpk)
+**[Download](https://github.com/Foglio1024/tera-restyle/raw/master/ProductionCreatePopUp/S1UI_ProductionCreatePopUp.gpk)**
+
+---
+### Merchant
+![img](https://cdn.discordapp.com/attachments/508588652243451937/508684558267318273/unknown.png)
+
+There isn't a standalone package for this window, but everything is in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Component/S1UIRES_Component.gpk)**. This means that also some parts of other windows will benefit of the changes made in these two packages.
