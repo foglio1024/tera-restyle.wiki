@@ -68,3 +68,11 @@ Most of popups are already included in **[S1UIRES_Skin](https://github.com/Fogli
 ![](https://cdn.discordapp.com/attachments/508588652243451937/508760533734916106/unknown.png)
 
 Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)**, as only the background was changed for now.
+
+---
+
+### Guild window (wip)
+
+![](https://cdn.discordapp.com/attachments/508588652243451937/509118578671484938/unknown.png)
+
+[Download](https://github.com/Foglio1024/tera-restyle/raw/master/GuildWindow/S1UI_GuildWindow.gpk)
