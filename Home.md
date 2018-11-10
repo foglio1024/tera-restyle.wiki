@@ -79,9 +79,12 @@ Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/
 
 ---
 
-### Profile window (wip)
+### Profile window
 
-![]()
+![](https://cdn.discordapp.com/attachments/508588652243451937/510752661604270101/unknown.png)
+![](https://cdn.discordapp.com/attachments/508588652243451937/510758099544702976/unknown.png)
+![](https://cdn.discordapp.com/attachments/508588652243451937/510780402919669770/unknown.png)
+
 [**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/PaperDoll/S1UI_PaperDoll.gpk)
 
 Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** too.
