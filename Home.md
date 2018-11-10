@@ -90,3 +90,9 @@ Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/
 Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Component/S1UIRES_Component.gpk)** too.
 
 ---
+
+### Friend list
+
+![](https://cdn.discordapp.com/attachments/508588652243451937/510861915178663937/unknown.png)
+
+[**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/CommunityWindow/S1UI_CommunityWindow.gpk)
