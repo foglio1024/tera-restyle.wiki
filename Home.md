@@ -87,6 +87,6 @@ Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/
 
 [**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/PaperDoll/S1UI_PaperDoll.gpk)
 
-Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** too.
+Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Component/S1UIRES_Component.gpk)** too.
 
 ---
