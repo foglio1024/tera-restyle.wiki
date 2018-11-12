@@ -96,3 +96,15 @@ Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/
 ![](https://cdn.discordapp.com/attachments/508588652243451937/510861915178663937/unknown.png)
 
 [**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/CommunityWindow/S1UI_CommunityWindow.gpk)
+
+---
+
+### Skill window
+
+This window will come in **restyled** and **modded** versions.
+- **Restyled** version will only feature new design.
+- **Modded** version will feature new design and automatic hiding of skill bar, like showed in [this video](https://www.youtube.com/watch?v=XspIwbhY5LI) 
+
+Restyle is not available yet.
+
+[**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/SkillWindow/S1UI_SkillWindow.gpk)
