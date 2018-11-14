@@ -110,3 +110,11 @@ Restyle is not available yet.
 **Modded version requires [S1UI_TestQuickSlot.gpk](https://github.com/Foglio1024/tera-restyle/raw/master/TestQuickSlot/S1UI_TestQuickSlot.gpk).**
 
 [**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/SkillWindow/S1UI_SkillWindow.gpk)
+
+---
+
+### Talents window
+
+![](https://cdn.discordapp.com/attachments/508588652243451937/512337586929532948/unknown.png)
+
+[**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/EpWindow/S1UI_EpWindow.gpk)
