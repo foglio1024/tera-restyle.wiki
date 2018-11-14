@@ -107,4 +107,6 @@ This window will come in **restyled** and **modded** versions.
 
 Restyle is not available yet.
 
+**Modded version requires [S1UI_TestQuickSlot.gpk](https://github.com/Foglio1024/tera-restyle/raw/master/TestQuickSlot/S1UI_TestQuickSlot.gpk).**
+
 [**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/SkillWindow/S1UI_SkillWindow.gpk)
