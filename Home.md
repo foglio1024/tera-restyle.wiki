@@ -115,6 +115,17 @@ Restyle is not available yet.
 
 ### Talents window
 
-![](https://cdn.discordapp.com/attachments/508588652243451937/512337586929532948/unknown.png)
+![](https://cdn.discordapp.com/attachments/508588652243451937/513062916174512128/unknown.png)
+![](https://cdn.discordapp.com/attachments/508588652243451937/513062710221602826/unknown.png)
 
 [**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/EpWindow/S1UI_EpWindow.gpk)
+
+---
+
+### Radar
+
+![](https://cdn.discordapp.com/attachments/508588652243451937/513061961253126144/unknown.png)
+![](https://cdn.discordapp.com/attachments/508588652243451937/513061915875082256/unknown.png)
+
+
+[**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/MiniMap/S1UI_MiniMap.gpk)
