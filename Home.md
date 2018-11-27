@@ -103,7 +103,8 @@ Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/
 
 This window will come in **restyled** and **modded** versions.
 - **Restyled** version will only feature new design.
-- **Modded** version will feature new design and automatic hiding of skill bar, like showed in [this video](https://www.youtube.com/watch?v=XspIwbhY5LI) 
+- **Modded** version will feature new design and 
+# automatic hiding of skill bar, like showed in [this video](https://www.youtube.com/watch?v=XspIwbhY5LI) 
 
 Restyle is not available yet.
 
