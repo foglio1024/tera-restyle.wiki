@@ -130,3 +130,12 @@ Restyle is not available yet.
 
 
 [**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/MiniMap/S1UI_MiniMap.gpk)
+
+---
+
+### Parcel post
+
+![](https://cdn.discordapp.com/attachments/508588652243451937/525377566144593961/unknown.png)
+
+**Mailbox window** is inside [**S1UIRES_Skin.gpk**](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk).
+**Read/write message** is in [**S1UI_ParcelPostLog.gpk**](https://github.com/Foglio1024/tera-restyle/raw/master/ParcelPostLog/S1UI_ParcelPostLog.gpk)
