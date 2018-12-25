@@ -36,6 +36,11 @@ TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0)
 **[Download](https://github.com/Foglio1024/tera-restyle/raw/master/ProductionCreatePopUp/S1UI_ProductionCreatePopUp.gpk)**
 
 ---
+### Crafting window
+
+**[Download](https://github.com/Foglio1024/tera-restyle/raw/master/ProductionList/S1UI_ProductionList.gpk)**
+
+---
 
 ### Merchant
 
