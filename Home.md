@@ -1,5 +1,12 @@
 This repository will contain modded TERA `gpk` files related to main ingame windows with a new modern style, similar to the UI revamp which came with patch 75. These files will be subject to updates for tweaks and adjustments.
 
+## FAQs
+- **Can you make Profile window show other players' dungeon clears?**
+  - No.
+- **MY skill bar is gone! What do?**
+  - [READ.](https://github.com/Foglio1024/tera-restyle/wiki/Home/_edit#skill-window)
+  - [THE.](https://github.com/Foglio1024/tera-restyle/wiki/Home/_edit#skill-window)
+  - [WIKI.](https://github.com/Foglio1024/tera-restyle/wiki/Home/_edit#skill-window)
 ## Installation
 
 - Go to `TERA/Client/S1Game/CookedPC` and create a `_restyle` folder (or any name, as long as it has `_` as prefix). If you're already using other mods or TCC gpks for UI removal, you can use that same folder (usually `_S1UI`).
@@ -84,11 +91,13 @@ Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/
 
 ---
 
-### Profile window
+### Profile window **-- Don't ask for other players' dungeon clears. It won't be added.**
 
 ![](https://cdn.discordapp.com/attachments/508588652243451937/510752661604270101/unknown.png)
 ![](https://cdn.discordapp.com/attachments/508588652243451937/510758099544702976/unknown.png)
 ![](https://cdn.discordapp.com/attachments/508588652243451937/510780402919669770/unknown.png)
+
+
 
 [**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/PaperDoll/S1UI_PaperDoll.gpk)
 
