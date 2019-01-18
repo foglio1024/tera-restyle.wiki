@@ -69,6 +69,8 @@ There isn't a standalone package for this window, but everything is in **[S1UIRE
 
 ![](https://cdn.discordapp.com/attachments/508588652243451937/508733636368007201/unknown.png)
 
+![](https://cdn.discordapp.com/attachments/508588652243451937/535911686331170816/unknown.png)
+
 
 Most of popups are already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)**, while some others are inside
 **[S1UI_InteractionPopup](https://github.com/Foglio1024/tera-restyle/raw/master/InteractionPopup/S1UI_InteractionPopup.gpk)**.
