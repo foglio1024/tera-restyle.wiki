@@ -24,9 +24,9 @@ TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0)
 
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508589384677851137/unknown.png)
 
-- **[Download (p79+)](https://github.com/Foglio1024/tera-restyle/raw/master/InventoryWindow/S1UI_InventoryWindow.gpk)**
+- **[Download (p79)](https://github.com/Foglio1024/tera-restyle/raw/p79/InventoryWindow/S1UI_InventoryWindow.gpk)**
 
-- **[Download (p78-)](https://github.com/Foglio1024/tera-restyle/raw/p78/InventoryWindow/S1UI_InventoryWindow.gpk)**
+- **[Download (<p78)](https://github.com/Foglio1024/tera-restyle/raw/p78/InventoryWindow/S1UI_InventoryWindow.gpk)**
 ---
 
 ### Bank
