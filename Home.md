@@ -134,6 +134,8 @@ Restyle is not available yet.
 
 [**Download (p79)**](https://github.com/Foglio1024/tera-restyle/raw/p79/SkillWindow/S1UI_SkillWindow.gpk)
 
+[**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/SkillWindow/S1UI_SkillWindow.gpk)
+
 ---
 
 ### Talents window
