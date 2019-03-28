@@ -24,6 +24,8 @@ TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0)
 
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508589384677851137/unknown.png)
 
+- **[Download (p80)](https://github.com/Foglio1024/tera-restyle/raw/master/InventoryWindow/S1UI_InventoryWindow.gpk)**
+
 - **[Download (p79)](https://github.com/Foglio1024/tera-restyle/raw/p79/InventoryWindow/S1UI_InventoryWindow.gpk)**
 
 - **[Download (<p78)](https://github.com/Foglio1024/tera-restyle/raw/p78/InventoryWindow/S1UI_InventoryWindow.gpk)**
@@ -90,7 +92,8 @@ Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/
 
 ![](https://cdn.discordapp.com/attachments/508588652243451937/509118578671484938/unknown.png)
 
-[Download](https://github.com/Foglio1024/tera-restyle/raw/master/GuildWindow/S1UI_GuildWindow.gpk)
+[Download (p80)](https://github.com/Foglio1024/tera-restyle/raw/master/GuildWindow/S1UI_GuildWindow.gpk)
+[Download (p79)](https://github.com/Foglio1024/tera-restyle/raw/p79/GuildWindow/S1UI_GuildWindow.gpk)
 
 ---
 
@@ -102,7 +105,9 @@ Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/
 
 
 
-[**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/PaperDoll/S1UI_PaperDoll.gpk)
+[**Download (p79)**](https://github.com/Foglio1024/tera-restyle/raw/p79/PaperDoll/S1UI_PaperDoll.gpk)
+
+[**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/PaperDoll/S1UI_PaperDoll.gpk)
 
 Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Component/S1UIRES_Component.gpk)** too.
 
@@ -127,7 +132,7 @@ Restyle is not available yet.
 
 **Modded version requires [S1UI_TestQuickSlot.gpk](https://github.com/Foglio1024/tera-restyle/raw/master/TestQuickSlot/S1UI_TestQuickSlot.gpk).**
 
-[**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/SkillWindow/S1UI_SkillWindow.gpk)
+[**Download (p79)**](https://github.com/Foglio1024/tera-restyle/raw/p79/SkillWindow/S1UI_SkillWindow.gpk)
 
 ---
 
@@ -146,7 +151,8 @@ Restyle is not available yet.
 ![](https://cdn.discordapp.com/attachments/508588652243451937/513061915875082256/unknown.png)
 
 
-[**Download**](https://github.com/Foglio1024/tera-restyle/raw/master/MiniMap/S1UI_MiniMap.gpk)
+[**Download (p79)**](https://github.com/Foglio1024/tera-restyle/raw/p79/MiniMap/S1UI_MiniMap.gpk)
+[**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/MiniMap/S1UI_MiniMap.gpk)
 
 ---
 
