@@ -56,7 +56,7 @@ TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0)
 
 ![img](https://cdn.discordapp.com/attachments/508588652243451937/508684558267318273/unknown.png)
 
-There isn't a standalone package for this window, but everything is in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Component/S1UIRES_Component.gpk)**. This means that also some parts of other windows will benefit of the changes made in these two packages.
+There isn't a standalone package for this window, but everything is in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/wiki#s1uires_component)**. This means that also some parts of other windows will benefit of the changes made in these two packages.
 
 ---
 
