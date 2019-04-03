@@ -4,9 +4,9 @@ This repository will contain modded TERA `gpk` files related to main ingame wind
 - **Can you make Profile window show other players' dungeon clears?**
   - No.
 - **MY skill bar is gone! What do?**
-  - [READ.](https://github.com/Foglio1024/tera-restyle/wiki/Home/_edit#skill-window)
-  - [THE.](https://github.com/Foglio1024/tera-restyle/wiki/Home/_edit#skill-window)
-  - [WIKI.](https://github.com/Foglio1024/tera-restyle/wiki/Home/_edit#skill-window)
+  - [READ.](https://github.com/Foglio1024/tera-restyle/wiki/Home#skill-window)
+  - [THE.](https://github.com/Foglio1024/tera-restyle/wiki/Home#skill-window)
+  - [WIKI.](https://github.com/Foglio1024/tera-restyle/wiki/Home#skill-window)
 ## Installation
 
 - Go to `TERA/Client/S1Game/CookedPC` and create a `_restyle` folder (or any name, as long as it has `_` as prefix). If you're already using other mods or TCC gpks for UI removal, you can use that same folder (usually `_S1UI`).
@@ -109,7 +109,7 @@ Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/
 
 [**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/PaperDoll/S1UI_PaperDoll.gpk)
 
-Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Component/S1UIRES_Component.gpk)** too.
+Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/wiki/Home#S1UIRES_Component)** too.
 
 ---
 
@@ -164,3 +164,13 @@ Restyle is not available yet.
 
 **Mailbox window** is inside [**S1UIRES_Skin.gpk**](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk).
 **Read/write message** is in [**S1UI_ParcelPostLog.gpk**](https://github.com/Foglio1024/tera-restyle/raw/master/ParcelPostLog/S1UI_ParcelPostLog.gpk)
+
+---
+
+### S1UIRES_Component
+
+Resource files containing textures used by pretty much all windows. This includes button backgrounds, map icons, scroll bars, etc.
+
+[**Download (p79)**](https://github.com/Foglio1024/tera-restyle/raw/p79/RES_Component/S1UIRES_Component.gpk).
+
+[**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Component/S1UIRES_Component.gpk).
