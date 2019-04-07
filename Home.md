@@ -175,6 +175,16 @@ Restyle is not available yet.
 
 ---
 
+### Forge
+
+![](https://cdn.discordapp.com/attachments/508588652243451937/564539044122460160/unknown.png)
+
+[**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/EquipmentUpgrade/S1UI_EquipmentUpgrade.gpk)
+
+---
+
+
+
 ### S1UIRES_Component
 
 Resource files containing textures used by pretty much all windows. This includes button backgrounds, map icons, scroll bars, etc.
