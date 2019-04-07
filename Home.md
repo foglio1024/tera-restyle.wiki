@@ -167,6 +167,14 @@ Restyle is not available yet.
 
 ---
 
+### Equipment Infusion
+
+![](https://media.discordapp.net/attachments/508588652243451937/564529384552267786/unknown.png)
+
+[**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/EquipmentCombine/S1UI_EquipmentCombine.gpk)
+
+---
+
 ### S1UIRES_Component
 
 Resource files containing textures used by pretty much all windows. This includes button backgrounds, map icons, scroll bars, etc.
