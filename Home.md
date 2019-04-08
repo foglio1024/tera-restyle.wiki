@@ -1,8 +1,6 @@
 This repository will contain modded TERA `gpk` files related to main ingame windows with a new modern style, similar to the UI revamp which came with patch 75. These files will be subject to updates for tweaks and adjustments.
 
 ## FAQs
-- **Can you make Profile window show other players' dungeon clears?**
-  - No.
 - **MY skill bar is gone! What do?**
   - [READ.](https://github.com/Foglio1024/tera-restyle/wiki/Home#skill-window)
   - [THE.](https://github.com/Foglio1024/tera-restyle/wiki/Home#skill-window)
@@ -97,17 +95,19 @@ Already included in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/
 
 ---
 
-### Profile window **-- Don't ask for other players' dungeon clears. It won't be added.**
+### Profile window
 
 ![](https://cdn.discordapp.com/attachments/508588652243451937/510752661604270101/unknown.png)
 ![](https://cdn.discordapp.com/attachments/508588652243451937/510758099544702976/unknown.png)
 ![](https://cdn.discordapp.com/attachments/508588652243451937/510780402919669770/unknown.png)
 
-
-
 [**Download (p79)**](https://github.com/Foglio1024/tera-restyle/raw/p79/PaperDoll/S1UI_PaperDoll.gpk)
 
 [**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/PaperDoll/S1UI_PaperDoll.gpk)
+
+[**Download with visible clears by Risenio (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/PaperDoll/Clears/S1UI_PaperDoll.gpk)
+
+**Note:** version with visible clears will stop working with patch 81.
 
 Requires **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/wiki/Home#S1UIRES_Component)** too.
 
