@@ -183,6 +183,11 @@ Restyle is not available yet.
 
 ---
 
+### LFG window
+
+Contained inside [**S1UIRES_Skin.gpk**](https://github.com/Foglio1024/tera-restyle/raw/meme/RES_Skin/S1UIRES_Skin.gpk).
+
+---
 
 
 ### S1UIRES_Component
