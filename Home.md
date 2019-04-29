@@ -196,4 +196,6 @@ Resource files containing textures used by pretty much all windows. This include
 
 [**Download (p79)**](https://github.com/Foglio1024/tera-restyle/raw/p79/RES_Component/S1UIRES_Component.gpk).
 
-[**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Component/S1UIRES_Component.gpk).
+[**Download (p80)**](https://github.com/Foglio1024/tera-restyle/raw/p80/RES_Component/S1UIRES_Component.gpk).
+
+[**Download (p81)**](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Component/S1UIRES_Component.gpk).
