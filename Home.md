@@ -52,9 +52,11 @@ TEXTUREGROUP_UI=(MinLODSize=1,MaxLODSize=4096,LODBias=0)
 
 ### Merchant
 
-![img](https://cdn.discordapp.com/attachments/508588652243451937/508684558267318273/unknown.png)
+![img](https://media.discordapp.net/attachments/508588652243451937/573508325388320810/unknown.png)
 
-There isn't a standalone package for this window, but everything is in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/wiki#s1uires_component)**. This means that also some parts of other windows will benefit of the changes made in these two packages.
+[Download (P81+)](https://github.com/Foglio1024/tera-restyle/raw/master/StoreWindow/S1UI_StoreWindow.gpk)
+
+[P80-]There isn't a standalone package for this window, but everything is in **[S1UIRES_Skin](https://github.com/Foglio1024/tera-restyle/raw/master/RES_Skin/S1UIRES_Skin.gpk)** and **[S1UIRES_Component](https://github.com/Foglio1024/tera-restyle/wiki#s1uires_component)**. This means that also some parts of other windows will benefit of the changes made in these two packages.
 
 ---
 
